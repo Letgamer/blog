@@ -1,0 +1,92 @@
+baseURL: https://blog.let-net.cc/
+theme: ["hugo-admonitions", "risotto"]
+title: blog.let-net.cc
+author: Alex Stephan
+copyright: © 2025 [Alex Stephan](https://blog.decent.id). [License](https://github.com/Letgamer/blog/blob/main/LICENSE.md).
+languageCode: en-us
+DefaultContentLanguage: en-us
+enableInlineShortcodes: true
+enableEmoji: true
+
+# Automatically add content sections to main menu
+sectionPagesMenu: main
+
+params:
+  noindex: false
+  hugoAdmonitions:
+    enable: true
+    theme: "dark"
+
+  theme:
+    palette: catppuccin-macchiato
+
+  about:
+    logo_image: ./images/profile.png
+    title: Alex Stephan
+    description: "Penetration Tester. CTF Player. NixOS enthusiast."
+
+  socialLinks:
+    - icon: fa-brands fa-github
+      title: GitHub
+      url: https://github.com/Letgamer
+    - icon: fa-solid fa-envelope
+      title: Email
+      url: mailto:alexstephan005@protonmail.com
+    - icon: fa-brands fa-mastodon
+      title: mastodon
+      url: https://social.tchncs.de/@let_gamer
+    - icon: fa-solid fa-rss
+      title: RSS Feed
+      url: https://blog.let-net.cc/post/index.xml
+  footer:
+    builtWith: Built with [Hugo](https://gohugo.io/) and [risotto](https://risotto.joeroe.io/).
+
+menu:
+  main:
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 10
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 11
+
+taxonomies:
+  tag: tags
+  category: categories
+  series: series
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true
+    extensions:
+      typographer: true
+      admonitions: true
+  tableOfContents:
+    startLevel: 1
+    endLevel: 3
+    ordered: true
+
+
+privacy:
+  vimeo:
+    disabled: false
+    simple: true
+  x:
+    disabled: false
+    enableDNT: true
+    simple: true
+  instagram:
+    disabled: false
+    simple: true
+  youtube:
+    disabled: false
+    privacyEnhanced: true
+
+services:
+  instagram:
+    disableInlineCSS: true
+  x:
+    disableInlineCSS: true
